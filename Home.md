@@ -1,2 +1,0 @@
-# Loxone-Shelly-Wiki
-
